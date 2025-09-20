@@ -1,0 +1,40 @@
+# Build outputs
+**/bin/
+**/obj/
+**/out/
+
+# Visual Studio
+.vs/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider IDE
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# NuGet packages
+*.nupkg
+packages/
+.nuget/
+
+# Logs
+*.log
+
+# Dotnet watch
+.dotnetwatch/
+
+# ASP.NET specific
+ScaffoldingReadMe.txt
+
+venv
+Sistema de Análisis de Opiniones de Clientes con Proceso ETL.pdf
+SRS-Sistema de Análisis de Opiniones de Clientes con Proceso ETL.pdf
+generar_csv.py
+csv
