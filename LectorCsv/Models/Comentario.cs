@@ -5,11 +5,13 @@ using System.Threading.Tasks;
 
 namespace LectorCsv.Models
 {
-    public class Comentario
+    public class ModeloComentario
     {
-        public int IdComentario { get; set; }
-        public string? RedSocial { get; set; }
-        public string? comentario { get; set; }
-        public DateTime FechaComentario { get; set; }
+        public string IdComentario { get; set; }
+        public string IdCliente { get; set; }
+        public string IdProducto { get; set; }
+        public string Fuente { get; set; }
+        public DateTime Fecha { get; set; }
+        public string? Comentario { get; set; }
     }
 }
