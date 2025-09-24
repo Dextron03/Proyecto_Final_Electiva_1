@@ -7,9 +7,9 @@ namespace LectorCsv.Models
 {
     public class Encuesta
     {
-        public string IdOpinion { get; set; }
-        public string IdCliente { get; set; }
-        public string IdProducto { get; set; }
+        public int IdOpinion { get; set; }
+        public int IdCliente { get; set; }
+        public int IdProducto { get; set; }
         public DateTime Fecha { get; set; }
         public string? Comentario { get; set; }
         public string Clasificación { get; set; }
