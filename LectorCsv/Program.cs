@@ -13,7 +13,15 @@ class Program
 
         foreach (var item in service.GetEntidades())
         {
-            Console.WriteLine(item.Comentario);
+            Console.WriteLine($@"
+            IdOpinion: {item.IdOpinion} 
+            IdCliente: {item.IdCliente} 
+            IdProducto: {item.IdProducto} 
+            Fecha: {item.Fecha} 
+            Comentario: {item.Comentario} 
+            Clasificacion: {item.Clasificacion} 
+            Puntaje de Satisfaccion: {item.PuntajeSatisfaccion} 
+            Fuente: {item.Fuente}");
         }
     }
 }
