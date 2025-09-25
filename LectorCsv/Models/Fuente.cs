@@ -7,7 +7,7 @@ namespace LectorCsv.Models
 {
     public class Fuente
     {
-        public int IdFuente { get; set; }
+        public string IdFuente { get; set; }
         public string? TipoFuente { get; set; }
         public DateTime FechaCarga { get; set; }
     }

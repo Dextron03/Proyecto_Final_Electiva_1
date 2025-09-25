@@ -7,8 +7,8 @@ namespace LectorCsv.Models
 {
     public class Producto
     {
-        public string? IdProduct { get; set; }
+        public string? IdProducto { get; set; }
         public string? Nombre { get; set; }
-        public string? Categoria { get; set; }
+        public string? Categoría { get; set; }
     }
 }
